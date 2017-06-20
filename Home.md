@@ -6,16 +6,16 @@ Welcome to the hausmania.org wiki!
 - [x] Artikkel-mal
 - [ ] Hamburger
 ## 2
-* Ny tekst
-* Noen artikler 
-* Lage grupper
-* Video
-* Favicon
-* Logo
-* Oppdatere ny.hausmania.org
+- [ ] Ny tekst
+- [ ] Noen artikler 
+- [ ] Lage grupper
+- [ ] Video
+- [ ] Favicon
+- [ ] Logo
+- [ ] Oppdatere ny.hausmania.org
 ## 3
-* Fargesykling
-* Litt animasjoner
-* Pil ned over videoen
+- [ ] Fargesykling
+- [ ] Litt animasjoner
+- [ ] Pil ned over videoen
 ## 4
-* Fikse redigering
+- [ ] Fikse redigering

@@ -1,12 +1,12 @@
 Welcome to the hausmania.org wiki!
 # TODO
 ## 1
-- [ ] Font: work sans semibold
+- [x] Font: work sans semibold
 - [x] Grupper-mal
 - [x] Artikkel-mal
 - [ ] Hamburger
 ## 2
-- [ ] Ny tekst
+- [x] Ny tekst
 - [ ] Noen artikler 
 - [ ] Lage grupper
 - [ ] Video

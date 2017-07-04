@@ -10,7 +10,7 @@ Welcome to the hausmania.org wiki!
 - [ ] Noen artikler 
 - [ ] Lage grupper
 - [ ] Video
-- [ ] Favicon
+- [x] Favicon
 - [ ] Logo
 - [ ] Oppdatere ny.hausmania.org
 ## 3

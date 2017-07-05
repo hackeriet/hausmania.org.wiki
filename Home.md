@@ -12,7 +12,7 @@ Welcome to the hausmania.org wiki!
 - [x] Video
 - [x] Favicon
 - [ ] Logo
-- [ ] Oppdatere ny.hausmania.org
+- [x] Oppdatere ny.hausmania.org
 ## 3
 - [ ] Fargesykling
 - [ ] Litt animasjoner

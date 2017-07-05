@@ -7,11 +7,11 @@ Welcome to the hausmania.org wiki!
 - [ ] Hamburger
 ## 2
 - [x] Ny tekst
-- [ ] Noen artikler 
-- [ ] Lage grupper
+- [x] Noen artikler 
+- [x] Lage grupper
 - [x] Video
 - [x] Favicon
-- [ ] Logo
+- [x] Logo
 - [x] Oppdatere ny.hausmania.org
 ## 3
 - [ ] Fargesykling
